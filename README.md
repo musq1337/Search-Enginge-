@@ -112,7 +112,7 @@ ctest -C Debug --output-on-failure
 ```json
 {
     "config": {
-        "name": "SkillboxSearchEngine",
+        "name": "SearchEngine",
         "version": "0.1",
         "max_responses": 5
     },
@@ -180,4 +180,3 @@ rank = absolute_relevance / max_absolute_relevance
 
 Mus Shady 
 
-Финальный проект курса "Разработчик на C++ с нуля" от Skillbox
